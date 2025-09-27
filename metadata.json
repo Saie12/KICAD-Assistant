@@ -1,0 +1,38 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v1",
+    "name": "AI PCB Design Assistant",
+    "description": "A comprehensive AI-powered PCB design automation plugin for KiCad 9.",
+    "description_full": "A comprehensive AI-powered PCB design automation plugin for KiCad 9 that transforms natural language prompts into complete PCB designs, handling everything from schematic generation to manufacturing files.",
+    "identifier": "com.saie12.ai-pcb-assistant",
+    "type": "plugin",
+    "author": {
+        "name": "Saie12",
+        "contact": {
+            "web": "https://github.com/Saie12"
+        }
+    },
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://github.com/Saie12/KICAD-Assistant",
+        "repository": "https://github.com/Saie12/KICAD-Assistant.git",
+        "issues": "https://github.com/Saie12/KICAD-Assistant/issues"
+    },
+    "tags": [
+        "ai",
+        "pcb",
+        "automation",
+        "schematic",
+        "layout",
+        "ipc"
+    ],
+    "versions": [
+        {
+            "version": "0.1.0",
+            "status": "development",
+            "kicad_version": "9.0",
+            "kicad_version_max": "9.99",
+            "runtime": "ipc",
+            "launchable": "plugins/__init__.py"
+        }
+    ]
+}
